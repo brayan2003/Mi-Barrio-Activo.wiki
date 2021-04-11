@@ -20,6 +20,7 @@ de su barrio. </li>
 <li type= "disc"> Brindar a los habitantes información sobre los diferentes eventos, tiendas, almacenes y reuniones de su barrio. </li>
 <li type="disc"> Verificar la usabilidad de la aplicación web (Mi Barrio Activo) sea cómoda y adecuada  para su uso al público. </li>
 </ul>
+
 ## Pregunta de Investigación
 
 ## Validaciones con usuario (4)
