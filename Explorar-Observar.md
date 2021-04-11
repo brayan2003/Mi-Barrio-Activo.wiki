@@ -12,6 +12,10 @@
 
 <span>Desarrollar una aplicación web la cual brinde información sobre diferentes eventos, tiendas, almacenes y reuniones de los mismo habitantes de la zona. </span>
 
+## Objetivo Especifico
+<ul>
+<li type= "disc"> Analizar la información obtenida de los eventos, tiendas, almacenes y reuniones del barrio. </li>
+</ul>
 ## Pregunta de Investigación
 
 ## Validaciones con usuario (4)
