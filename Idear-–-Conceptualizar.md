@@ -2,7 +2,7 @@
 
 <center><h2> Objetivos </h2><center>
 <ul>
- <li type="disc">Objetivo General</li>
+<b> <li type="disc">Objetivo General</li></b>
 
 <span>Desarrollar una aplicación web la cual brinde información sobre diferentes eventos, tiendas, almacenes y reuniones de los mismo habitantes de la zona. </span>
 
@@ -15,6 +15,7 @@ de su barrio. </li>
 <li type="disc"> Verificar la usabilidad de la aplicación web (Mi Barrio Activo) sea cómoda y adecuada  para su uso al público. </li>
 </ul>
 </ul>
+
 ## Requisitos: funcionales y no funcionales
 
 ## Proyectos similares
